@@ -12,3 +12,7 @@ Cybersecurity Researcher & Penetration Testing Learner
 ## Operating Systems
 - BlackArch Linux
 - Parrot OS
+
+-  ## Certifications In Progress
+- CPTE (Certified Penetration Testing Engineer)
+- CPEH (Certified Professional Ethical Hacker)
